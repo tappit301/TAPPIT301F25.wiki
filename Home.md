@@ -11,3 +11,5 @@ Welcome to the Tappit wiki!
 [Story Boards](https://github.com/tappit301/Project-Part-2-/wiki/Story-Boards)
 
 [CRC Cards](https://github.com/tappit301/Project-Part-2-/wiki/CRC-Cards)
+
+[Meeting notes and Weekly Progress](https://github.com/tappit301/Project-Part-2-/wiki/CRC-Cards)
