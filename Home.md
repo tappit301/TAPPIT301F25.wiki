@@ -4,7 +4,7 @@ Welcome to the Tappit wiki!
 [Product Backlog.pdf](https://github.com/user-attachments/files/23030386/Product.Backlog.pdf)
 [UI Mockups.pdf](https://github.com/user-attachments/files/23030932/UI.Mockups.pdf)
 
-[User-Interface Mockups](https://github.com/tappit301/Project-Part-2-.wiki.git)
+[User-Interface Mockups](https://github.com/tappit301/Project-Part-2-.wiki.git)//
 [Product Backlog ](https://github.com/tappit301/Project-Part-2-.wiki.git)
 [Story Boards](https://github.com/tappit301/Project-Part-2-.wiki.git)
 [CRC Cards](https://github.com/tappit301/Project-Part-2-.wiki.git)
