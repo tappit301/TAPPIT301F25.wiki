@@ -12,4 +12,4 @@ Welcome to the Tappit wiki!
 
 [CRC Cards](https://github.com/tappit301/Project-Part-2-/wiki/CRC-Cards)
 
-[Meeting notes and Weekly Progress](https://github.com/tappit301/Project-Part-2-/wiki/CRC-Cards)
+[Meeting notes and Weekly Progress](https://github.com/tappit301/Project-Part-2-/wiki/Meeting-Notes-&-Weekly-Progress)
