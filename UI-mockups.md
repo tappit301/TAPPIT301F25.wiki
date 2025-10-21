@@ -2,6 +2,8 @@
 
 <img width="1036" height="824" alt="image" src="https://github.com/user-attachments/assets/b070aaf9-9d0a-4058-bdf8-1f79e98c3a30" />
 
+Welcome to the home page 
+
 <img width="1005" height="793" alt="image" src="https://github.com/user-attachments/assets/c10537b6-0760-453a-b65d-20653b8a4343" />
 
 <img width="867" height="666" alt="image" src="https://github.com/user-attachments/assets/c94583fd-ce61-4ce4-93bf-76218cb5a122" />
