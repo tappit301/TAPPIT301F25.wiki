@@ -8,6 +8,6 @@ Welcome to the Tappit wiki!
 
 [Product Backlog ](https://github.com/tappit301/Project-Part-2-/wiki/Product-Backlog)
 
-[Story Boards](https://github.com/tappit301/Project-Part-2-.wiki.git)
+[Story Boards](https://github.com/tappit301/Project-Part-2-/wiki/Story-Boards)
 
 [CRC Cards](https://github.com/tappit301/Project-Part-2-/wiki/CRC-Cards)
