@@ -1,25 +1,34 @@
 Meeting Notes & Weekly Progress
+
+
 This page documents our team’s meetings, discussions, and overall progress throughout Project Part 2 of the Event Lottery System.
 Attendees: Siya, Aymone, Vasu, Yashit, Pavan, Krishika
 Platform: Zoom
 Duration: - 1 hour
+
  Agenda:
+
 Review progress on all deliverables (CRC cards, UI mockups, storyboard, product backlog).
 Confirm consistency between documents.
 Discuss submission procedure and GitHub structure.
 Address any pending questions from the TA.
+
+
  Key Discussion Points:
 Ensured all CRC cards covered responsibilities, collaborators, and relevant classes.
 Reviewed all UI mockups and storyboards to confirm alignment with project requirements.
 Agreed to differentiate between organizer, attendee, and admin roles in the storyboard only, not in UI mockups (per TA advice).
 Verified that all PDFs would be uploaded under a single /docs folder in the GitHub repo.
 Decided to record meeting summaries and design choices in the Wiki for TA review.
+
+
   Decisions Made:
 CRC cards finalized by Siya and Aymone.
 UI mockups and storyboard finalized by Vasu and Yashit.
 Product backlog finalized by Pavan and Krishika.
 Siya will upload all PDFs and create the README.md file.
 Vasu will structure the Wiki and add deliverable links.
+
 
  Pair Meetings
 Vasu & Yashit:
@@ -34,7 +43,9 @@ Created the product backlog using user stories divided by user roles.
 Added story points, risk levels, and release notes for the checkpoint.
 Confirmed all requirements matched the project outline.
 
+
  Ongoing Communication
+
 Discord & TA Questions:
 Asked whether role-specific UI mockups were required — TA confirmed it’s only needed in the storyboard.
 Asked if team discussions should be documented — TA confirmed to use the Wiki for this.
