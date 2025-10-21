@@ -34,10 +34,14 @@ Vasu will structure the Wiki and add deliverable links.
 Vasu & Yashit:
 Collaborated multiple times during the week to refine Figma UI screens and connect each storyboard transition.
 Ensured that navigation arrows and layout flow matched the app’s functional description.
+
+
 Aymone & Siya:
 Worked together to define all class responsibilities and collaborators for CRC cards.
 Reorganized some classes for clarity (e.g., splitting Event and Lottery System).
 Siya formatted and exported the final CRC PDF.
+
+
 Pavan & Krishika:
 Created the product backlog using user stories divided by user roles.
 Added story points, risk levels, and release notes for the checkpoint.
@@ -50,6 +54,8 @@ Discord & TA Questions:
 Asked whether role-specific UI mockups were required — TA confirmed it’s only needed in the storyboard.
 Asked if team discussions should be documented — TA confirmed to use the Wiki for this.
 Confirmed that all project files must be self-contained in GitHub, not Google Docs.
+
+
 Group Chat:
 Maintained daily communication to share progress, check on each other’s parts, and give feedback.
 Shared screenshots of mockups and snippets of CRC drafts for team review.
