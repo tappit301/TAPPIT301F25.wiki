@@ -10,4 +10,4 @@ Welcome to the Tappit wiki!
 
 [Story Boards](https://github.com/tappit301/Project-Part-2-.wiki.git)
 
-[CRC Cards](https://github.com/tappit301/Project-Part-2-.wiki.git)
+[CRC Cards](https://github.com/tappit301/Project-Part-2-/wiki/CRC-Cards)
