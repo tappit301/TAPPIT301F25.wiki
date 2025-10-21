@@ -1,1 +1,3 @@
 Welcome to the Project-Part-2- wiki!
+[CMPUT 301 CRC CARDS.pdf](https://github.com/user-attachments/files/23029948/CMPUT.301.CRC.CARDS.pdf)
+[Storyboards.pdf](https://github.com/user-attachments/files/23029949/Storyboards.pdf)
