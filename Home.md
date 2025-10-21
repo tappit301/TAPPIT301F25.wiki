@@ -6,7 +6,7 @@ Welcome to the Tappit wiki!
 
 [User-Interface Mockups](https://github.com/tappit301/Project-Part-2-/wiki/UI-mockups) 
 
-[Product Backlog ](https://github.com/tappit301/Project-Part-2-.wiki.git)
+[Product Backlog ](https://github.com/tappit301/Project-Part-2-/wiki/Product-Backlog)
 
 [Story Boards](https://github.com/tappit301/Project-Part-2-.wiki.git)
 
