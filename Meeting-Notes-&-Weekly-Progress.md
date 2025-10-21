@@ -23,14 +23,18 @@ Decided to record meeting summaries and design choices in the Wiki for TA review
 
 
   Decisions Made:
-CRC cards finalized by Siya and Aymone.
+
+
 UI mockups and storyboard finalized by Vasu and Yashit.
 Product backlog finalized by Pavan and Krishika.
+CRC cards finalized by Siya and Aymone.
 Siya will upload all PDFs and create the README.md file.
-Vasu will structure the Wiki and add deliverable links.
+Vasu will structure the Wiki and add links to deliverables.
 
 
  Pair Meetings
+
+
 Vasu & Yashit:
 Collaborated multiple times during the week to refine Figma UI screens and connect each storyboard transition.
 Ensured that navigation arrows and layout flow matched the app’s functional description.
