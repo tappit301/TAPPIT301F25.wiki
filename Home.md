@@ -34,3 +34,4 @@ It highlights our team’s progress in transforming the initial designs into a f
 - [UI Mockups](https://github.com/tappit301/TAPPIT301F25/wiki/part3)
 - [Storyboards](https://github.com/tappit301/TAPPIT301F25/wiki/Storyboard:-Project-3)
 - [UML Diagrams](https://github.com/tappit301/TAPPIT301F25/wiki/UML-Diagrams)
+-[CRC Cards](https://github.com/tappit301/TAPPIT301F25/wiki/CRC-CARDS:-Project-3)
