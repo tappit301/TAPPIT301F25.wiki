@@ -32,5 +32,5 @@ This section documents the **development and integration phase**, where the plan
 It highlights our team’s progress in transforming the initial designs into a functional Android application — as demonstrated through the: 
 - [Product Backlog](https://github.com/tappit301/TAPPIT301F25/wiki/Product_Backlog2)
 - [UI Mockups](https://github.com/tappit301/TAPPIT301F25/wiki/Ui_mockups2)
-- Storyboards
+- [Storyboards](https://github.com/tappit301/TAPPIT301F25/wiki/Story_boards2)
 - [UML Diagrams](https://github.com/tappit301/TAPPIT301F25/wiki/UML-Diagrams)
