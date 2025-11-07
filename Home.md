@@ -22,7 +22,7 @@ The app supports three user roles:
 ### Project Part 2 — Requirements & Design]([Project Part 2](https://github.com/tappit301/TAPPIT301F25/wiki))
 This section focuses on the ** initial planning and design phase** of the application.  
 It includes:
-- The **Product Backlog** of user stories with story points and risk levels  
+- The (**[Product Backlog]**((https://github.com/tappit301/TAPPIT301F25/wiki)) of user stories with story points and risk levels  
 - **UI Mockups** showing main screens and user flows  
 - **Storyboard Sequences** illustrating user interactions  
 - **CRC Cards** representing object-oriented analysis of major classes
