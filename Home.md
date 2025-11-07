@@ -29,7 +29,8 @@ It includes:
 
 ### Project Part 3 — Implementation & Integration](./Project-Part-3)
 This section documents the **development and integration phase**, where the planned features were implemented using **Firebase** and **Android Studio**.  
-It highlights our team’s progress in transforming the initial designs into a functional Android application — as demonstrated through the: **Product Backlog** 
+It highlights our team’s progress in transforming the initial designs into a functional Android application — as demonstrated through the: 
+- **Product Backlog** 
 - **UI Mockups** 
 - **Storyboards**
 - **UML Diagrams**
