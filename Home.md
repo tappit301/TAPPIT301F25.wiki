@@ -17,4 +17,19 @@ The app supports three user roles:
 - **Administrator** *(optional)* – oversees event fairness and manages inappropriate content  
 
 ---
-=
+## Documentation Overview
+
+### Project Part 2 — Requirements & Design](./Project-Part-2)
+This section focuses on the ** initial planning and design phase** of the application.  
+It includes:
+- The **Product Backlog** of user stories with story points and risk levels  
+- **UI Mockups** showing main screens and user flows  
+- **Storyboard Sequences** illustrating user interactions  
+- **CRC Cards** representing object-oriented analysis of major classes
+
+### Project Part 3 — Implementation & Integration](./Project-Part-3)
+This section documents the **development and integration phase**, where the planned features were implemented using **Firebase** and **Android Studio**.  
+It highlights our team’s progress in transforming the initial designs into a functional Android application — as demonstrated through the: **Product Backlog** 
+- **UI Mockups** 
+- **Storyboards**
+- **UML Diagrams**
