@@ -30,7 +30,7 @@ It includes:
 ### Project Part 3 — Implementation & Integration](./Project Part 3)
 This section documents the **development and integration phase**, where the planned features were implemented using **Firebase** and **Android Studio**.  
 It highlights our team’s progress in transforming the initial designs into a functional Android application — as demonstrated through the: 
-- [Product Backlog](https://github.com/tappit301/TAPPIT301F25/wiki/part1)
+- [Product Backlog](https://github.com/tappit301/TAPPIT301F25/wiki/Product-Backlog:-project-3)
 - [UI Mockups](https://github.com/tappit301/TAPPIT301F25/wiki/UI-Mockups:-Project-3)
 - [Storyboards](https://github.com/tappit301/TAPPIT301F25/wiki/Storyboard:-Project-3)
 - [UML Diagrams](https://github.com/tappit301/TAPPIT301F25/wiki/UML-Class-Diagrams)
