@@ -33,4 +33,4 @@ It highlights our team’s progress in transforming the initial designs into a f
 - **Product Backlog** 
 - **UI Mockups** 
 - **Storyboards**
-- **UML Diagrams**
+- [UML Diagrams](https://github.com/tappit301/TAPPIT301F25/wiki/UML-Diagrams)
