@@ -25,7 +25,7 @@ It includes:
 - The [product backlogs](https://github.com/tappit301/TAPPIT301F25/wiki/Product-Backlog) of user stories with story points and risk levels  
 - [UI Mockups](https://github.com/tappit301/TAPPIT301F25/wiki/UI-mockups) showing main screens and user flows  
 - [Storyboard Sequences](https://github.com/tappit301/TAPPIT301F25/wiki/Story-Boards) illustrating user interactions  
-- **CRC Cards** representing object-oriented analysis of major classes
+- [CRC Cards](https://github.com/tappit301/TAPPIT301F25/wiki/CRC-Cards) representing object-oriented analysis of major classes
 
 ### Project Part 3 — Implementation & Integration](./Project Part 3)
 This section documents the **development and integration phase**, where the planned features were implemented using **Firebase** and **Android Studio**.  
