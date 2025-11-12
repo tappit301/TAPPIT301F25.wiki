@@ -64,3 +64,13 @@ Group Chat:
 Maintained daily communication to share progress, check on each other’s parts, and give feedback.
 Shared screenshots of mockups and snippets of CRC drafts for team review.
 Used group chat to remind about deadlines and small updates.
+
+Team Meeting @12 Nov Notes:
+We talked about dividing our roles for the project. Everyone will now work on a particular functionality in the app and will be responsible for coding that feature, creating xml for it, java docs etc.
+1. Pavan is working on Explore Events Page.
+2. Vasu on Notifications
+3. Krishika on Event Poster
+4. Siya on Profile icon
+5. Yashit on Upcoming/past events toggle.
+
+We'll start working on it right away, and should be done ideally by sunday evening. We'll meet again on Sunday and check on the progress.
