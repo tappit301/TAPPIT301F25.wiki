@@ -74,3 +74,6 @@ We talked about dividing our roles for the project. Everyone will now work on a 
 5. Yashit on Upcoming/past events toggle.
 
 We'll start working on it right away, and should be done ideally by sunday evening. We'll meet again on Sunday and check on the progress.
+
+### Team Meeting @17 Nov Notes (Joined by Pavan, Siya, Krishika, Vasu):
+We further talked about our progress about the project: the issues, concerns etc. We also discussed our plan of action on how we are going to implemenet next set of features. We plan to meet again tomorrow i.e Nov 18 and work on the projeect togehter.
