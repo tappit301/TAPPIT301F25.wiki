@@ -65,6 +65,9 @@ Maintained daily communication to share progress, check on each other’s parts,
 Shared screenshots of mockups and snippets of CRC drafts for team review.
 Used group chat to remind about deadlines and small updates.
 
+### Team Neeting @ 7 Nov Notes (Joined by Vasu, Siya, Yashit, Krishika):
+We met together to work on our code for project part 3. We implemented features, made sure the code was working and pushed the final code for project part 3. 
+
 ### Team Meeting @12 Nov Notes:
 We talked about dividing our roles for the project. Everyone will now work on a particular functionality in the app and will be responsible for coding that feature, creating xml for it, java docs etc.
 1. Pavan is working on Explore Events Page.
