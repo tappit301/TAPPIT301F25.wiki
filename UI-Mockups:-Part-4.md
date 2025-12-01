@@ -22,4 +22,18 @@ US 01.02.01 As an entrant, I want to provide my personal information such as nam
 
 <img width="1204" height="469" alt="image" src="https://github.com/user-attachments/assets/9bb66f04-f751-41c3-88ce-33a51ef1f35a" />
 
+US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app.
+
+US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
+
+US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
+
+US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins
+
+US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile
+
+US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code.
+
+Note :-> here in the attached fragment, it probably not showing the delete profile but we do implement in our codebase.
+
 
