@@ -15,3 +15,8 @@ US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
 US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details.
 
 US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password.
+
+<img width="610" height="374" alt="image" src="https://github.com/user-attachments/assets/ea05ec4e-7278-401b-9eef-1acc016dd821" />
+
+US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
+
