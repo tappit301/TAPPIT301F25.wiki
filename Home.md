@@ -27,7 +27,7 @@ It includes:
 - [Storyboard Sequences](https://github.com/tappit301/TAPPIT301F25/wiki/Story-Boards) illustrating user interactions  
 - [CRC Cards](https://github.com/tappit301/TAPPIT301F25/wiki/CRC-Cards) representing object-oriented analysis of major classes
 
-### Project Part 3 — Implementation & Integration](./Project Part 3)
+### Project Part 3 — Implementation & Integration](Project Part 3)
 This section documents the **development and integration phase**, where the planned features were implemented using **Firebase** and **Android Studio**.  
 It highlights our team’s progress in transforming the initial designs into a functional Android application — as demonstrated through the: 
 - [Product Backlog](https://github.com/tappit301/TAPPIT301F25/wiki/Product-Backlog:-project-3)
@@ -35,3 +35,6 @@ It highlights our team’s progress in transforming the initial designs into a f
 - [Storyboards](https://github.com/tappit301/TAPPIT301F25/wiki/Storyboard:-Project-3)
 - [UML Diagrams](https://github.com/tappit301/TAPPIT301F25/wiki/UML-Class-Diagrams-Project-Part-3)
 - [CRC Cards](https://github.com/tappit301/TAPPIT301F25/wiki/CRC-CARDS:-Project-3)
+
+### Project Part 4 - Final Checkpoint
+This section documents the final stage of the project, finalizing our project features, compiling our work together and ensuring no user story was left untouched.
