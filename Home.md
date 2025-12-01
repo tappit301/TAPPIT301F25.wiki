@@ -43,7 +43,7 @@ It highlights our team’s progress in transforming the initial designs into a f
 ### Project Part 4 - Final Checkpoint
 This section documents the final stage of the project, finalizing our project features, compiling our work together and ensuring no user story was left untouched.
 
-- [Product Backlog](https://github.com/tappit301/TAPPIT301F25/wiki/Product-Backlog:-Part-4)
+- [Product Backlog](https://github.com/tappit301/TAPPIT301F25/wiki/product_backlog4)
 - [UI Mockups](https://github.com/tappit301/TAPPIT301F25/wiki/UI-Mockups:-Part-4)
 - [Storyboards](https://github.com/tappit301/TAPPIT301F25/wiki/Storyboard:-Part-4)
 - [UML Diagrams](https://github.com/tappit301/TAPPIT301F25/wiki/UML-Diagrams:-part-4)
