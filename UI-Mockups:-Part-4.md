@@ -54,3 +54,24 @@ US 03.07.01 As an administrator I want to remove organizers that violate app pol
 
 US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers.
 
+<img width="515" height="662" alt="image" src="https://github.com/user-attachments/assets/1072a78c-7719-4764-9cda-163bcaf1967b" />
+
+US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
+
+<img width="301" height="707" alt="image" src="https://github.com/user-attachments/assets/c6993323-0aa1-4c8e-b6b6-57f7a1e87162" />
+
+US 02.01.04 As an organizer, I want to set a registration period.
+
+US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event.
+
+US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list.
+
+US 02.04.01 As an organizer I want to upload an event poster to the event details page to provide visual information to entrants.
+
+US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants.
+
+<img width="374" height="503" alt="image" src="https://github.com/user-attachments/assets/3522d601-017c-4b1e-9593-260dc546610f" />
+
+
+
+
