@@ -91,4 +91,11 @@ US 02.07.02 As an organizer I want to send notifications to all selected entrant
 
 US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
 
+<img width="1085" height="328" alt="image" src="https://github.com/user-attachments/assets/ae383f66-d9ea-4ad8-99a1-6874fbd0921a" />
+
+US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
+
+US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
+
+US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admins
 
