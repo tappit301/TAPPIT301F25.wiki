@@ -38,3 +38,9 @@ It highlights our team’s progress in transforming the initial designs into a f
 
 ### Project Part 4 - Final Checkpoint
 This section documents the final stage of the project, finalizing our project features, compiling our work together and ensuring no user story was left untouched.
+
+- [Product Backlog]
+- [UI Mockups]
+- [Storyboards]
+- [UML Diagrams]
+- [CRC Cards]
