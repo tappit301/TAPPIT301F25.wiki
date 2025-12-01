@@ -65,67 +65,58 @@ Maintained daily communication to share progress, check on each other’s parts,
 Shared screenshots of mockups and snippets of CRC drafts for team review.
 Used group chat to remind about deadlines and small updates.
 
-### Team Neeting @ 7 Nov Notes (Joined by Vasu, Siya, Yashit, Krishika):
-We met together to work on our code for project part 3. We implemented features, made sure the code was working and pushed the final code for project part 3. 
-
-### Team Meeting @12 Nov Notes:
-We talked about dividing our roles for the project. Everyone will now work on a particular functionality in the app and will be responsible for coding that feature, creating xml for it, java docs etc.
-1. Pavan is working on Explore Events Page.
-2. Vasu on Notifications
-3. Krishika on Event Poster
-4. Siya on Profile icon
-5. Yashit on Upcoming/past events toggle.
-
-We'll start working on it right away, and should be done ideally by sunday evening. We'll meet again on Sunday and check on the progress.
-
 Team Meeting Notes (Chronological Summary)
 Team Meeting @ 12 Nov (4:30 PM – 5:00 PM)
 Attendees: Siya, Krishika, Pavan, Vasu
-We aligned on the MVP feature list and clarified the responsibilities for each member. We reviewed the basic app flow and finalized the structure for the Explore Events and Create Event pages. We also discussed early UI changes that needed to be made before implementing backend functionalities. Everyone shared their blockers and we set goals for the upcoming week.
+We went over the MVP features and made sure everyone understood their responsibilities. We also walked through the basic app flow and finalized how the Explore Events and Create Event pages should look. Some early UI adjustments were identified before we could start backend work. Everyone shared what they were stuck on, and we set small goals for the coming week.
+
 
 Team Meeting @ 17 Nov (8:00 PM – 9:00 PM)
 Attendees: Pavan, Siya, Krishika, Vasu
-We further talked about our progress on the project including issues and concerns. We discussed our plan of action for implementing the next set of features. We planned to meet again on Nov 18 and work on the project together.
+We checked in on our progress and talked through any new issues that had come up. We also planned out the next set of features we wanted to implement. By the end, we decided to meet again on Nov 18 and continue working together.
+
 
 Team Meeting @ 18 Nov (5:30 PM – 8:00 PM)
 Attendees: Pavan, Siya, Krishika, Vasu, Yashit, Aymone
-We continued discussing project progress, issues, and concerns. Pavan needed help with the Explore Events page, so he and Siya worked together on layout fixes and event card rendering. The rest continued implementing their assigned components. We also reviewed the new Firebase structure and adjusted our code accordingly.
+We continued reviewing everyone’s updates and challenges. Pavan needed help with the Explore Events page, so he and Siya worked on improving the layout and getting the event cards to render properly. The rest of the team kept working on their parts, and we also took some time to look at the updated Firebase structure and made changes to match it.
 
-Team Meeting @ 20 Nov (Time Noted Earlier)
+
+Team Meeting @ 20 Nov
 Attendees: Aymone, Siya, Krishika, Yashit, Vasu
-We discussed ongoing progress and blockers. Siya and Krishika worked together on the lottery system implementation, focusing on ticket validation and draw logic. Pavan continued working on admin functionalities. Others kept working on UI integrations and logic for their assigned pages.
+This meeting focused on ongoing issues and next steps. Siya and Krishika worked together on the lottery system, mainly on ticket validation and how the draw should work. Pavan continued with the admin features, and others worked on UI connections and logic needed for their pages.
 
 
 Team Meeting @ 21 Nov (Friday, 5:00 PM)
-Attendees: Team Members Available
-We reviewed the app navigation flow and fixed minor UI inconsistencies between pages. We updated the Firestore rules to support new data fields. Yashit shared updates on geolocation research, and we refined the plan for integrating the user's live location with event distance filtering. We also revisited the Git branching strategy to keep the repo clean.
-
-
+Attendees: Team members available
+We reviewed the navigation flow for the app and fixed a few visual inconsistencies. We also updated our Firestore rules to support new fields added earlier. Yashit gave an update on the geolocation work, and we clarified how event distance filtering would be handled. We also revisited our Git workflow to avoid clutter and keep the branches organized.
 Team Meeting @ 25 Nov (4:00 PM – 5:00 PM)
-We further discussed progress and concerns. We finalized our plan for the next features.
-• Yashit continued implementing the geolocation feature.
-• Aymone worked on profile functionalities such as editing user info and profile picture updates.
-• Others worked on integrating frontend UI with Firestore queries.
-We scheduled a follow-up meeting for Nov 27.
+We continued discussing progress and decided on what to focus on next.
+• Yashit worked on the geolocation feature.
+• Aymone worked on the user profile section, including editing profile details and profile pictures.
+• The rest of the team continued connecting UI components to Firestore data.
 
 
+We planned to meet again on Nov 27.
 Team Meeting @ 27 Nov (10:00 AM – 10:45 AM)
-We discussed current blockers and validated our progress towards the final deliverables. Pavan was working on test cases and setting up unit tests for major components. Other team members continued polishing their features. We also reviewed the event creation workflow to ensure consistency.
+We checked in on everyone’s current tasks and cleared up some blockers. Pavan focused on writing test cases and setting up unit tests. The rest of the team kept refining their features and we also reviewed the event creation workflow to make sure it was consistent across screens.
+
 
 Team Working Session @ 27 Nov (11:00 AM – 4:00 PM)
-This was a longer working session focused on implementation.
-• We collaborated on the Manage Event button—ensuring only event creators can see and access management options.
-• Added UI for editing event details and updating event status.
-• Fixed bugs related to asynchronous Firestore reads that caused delays in loading event data.
-• Improved navigation from event details → manage event → update confirmation screen.
-Everyone contributed to debugging and refining the flow to make the feature fully functional.
-
+This was a longer working session where we focused on implementation. We worked together on the Manage Event button so that only event creators could access the management options. We also added UI for editing event details and updating event status. Some Firestore delay bugs were fixed, and we improved the navigation flow between event details, manage event, and confirmation screens. Everyone pitched in to debug and clean things up.
 
 Team Meeting @ 29 Nov
 Attendees: Yashit, Krishika, Siya, Vasu, Pavan, Aymone
-We discussed progress and focused mainly on geolocation and event management integration. Yashit shared updates about the relocation/geolocation logic and how user coordinates should be fetched and stored. As a team, we worked on merging the Manage Events feature with the Geolocation feature to ensure compatibility and smooth navigation. We also resolved merge conflicts and tested the combined functionality to confirm that event filtering and event management buttons worked correctly across devices.
-Team Meeting @ 30 Nov
+We mainly discussed geolocation and event management updates. Yashit explained the relocation/geolocation logic and how user coordinates would be handled. As a team, we merged the Manage Events implementation with the geolocation feature to make sure everything worked smoothly together. We also fixed merge conflicts and tested the combined changes to confirm that event filtering and management buttons behaved correctly on different devices.
 
+Team Meeting @ 30 Nov
+Attendees: Full team
+This meeting focused on preparing for the final submission. We reviewed the remaining tasks and made sure everything was on track.
+• We looked at the test cases and added missing ones.
+• Completed SNFROIS tests to verify UI behaviour.
+• Updated the UML diagrams to reflect recent changes.
+• Refined the Storyboard to match the final app experience.
+• Updated the Product Backlog and checked off completed items.
+• Confirmed that the app met all required implementation details for the project.
 
 Attendees: Full Team
 We discussed remaining tasks before final submission and aligned on all deliverables. The main topics included:
