@@ -65,7 +65,7 @@ Maintained daily communication to share progress, check on each other’s parts,
 Shared screenshots of mockups and snippets of CRC drafts for team review.
 Used group chat to remind about deadlines and small updates.
 
-Team Meeting Notes (Chronological Summary)
+Team Meeting Notes 
 Team Meeting @ 12 Nov (4:30 PM – 5:00 PM)
 Attendees: Siya, Krishika, Pavan, Vasu
 We went over the MVP features and made sure everyone understood their responsibilities. We also walked through the basic app flow and finalized how the Explore Events and Create Event pages should look. Some early UI adjustments were identified before we could start backend work. Everyone shared what they were stuck on, and we set small goals for the coming week.
@@ -94,6 +94,22 @@ We continued discussing progress and decided on what to focus on next.
 • Yashit worked on the geolocation feature.
 • Aymone worked on the user profile section, including editing profile details and profile pictures.
 • The rest of the team continued connecting UI components to Firestore data.
+
+
+Team Meeting @ 23 Nov
+The team met to check in on everyone’s progress and go over a few UI issues that had come up. Most of the discussion focused on the Explore Events and Event Details pages, making sure they looked consistent across different screen sizes and devices. We also walked through the navigation flow from the home page to individual event actions to make sure it felt smooth. Everyone shared what they planned to complete before the next meeting so we could keep things moving.
+
+
+Team Meeting @ 24 Nov
+In this meeting, we spent time making sure the backend and frontend were aligned. We reviewed our Firestore collections and confirmed which fields were needed for the lottery feature, event editing, and the geolocation work. We also talked about cleaning up unused code and reorganizing some of the files so the project structure would be easier to maintain. Before wrapping up, we reviewed a few unfinished UI areas, especially around the profile editing and event creation pages.
+
+
+Team Meeting @ 25 Nov (4:00 PM – 5:00 PM)
+We continued discussing our progress and clarified what still needed to be completed for the upcoming deadlines. Yashit updated us on improvements to the geolocation feature, while Aymone continued refining the profile page and connecting it properly to Firestore. The rest of the team focused on wiring up UI components to the backend and fixing smaller layout issues. We also briefly talked about the documentation we would need later in the week and confirmed our plan to meet again on Nov 27.
+
+
+Team Meeting @ 26 Nov
+This meeting was mostly focused on polishing the work done so far. We spent time testing the latest features together, including the event creation flow and the updated profile components. A few delays in Firestore reads were causing screens to load slowly, so we discussed adding proper loading states and reorganizing some logic to fix it. We also reviewed pull requests to make sure everything matched the project’s style and structure. Before ending the meeting, we outlined what each person needed to finish before the longer work session scheduled for Nov 27.
 
 
 We planned to meet again on Nov 27.
