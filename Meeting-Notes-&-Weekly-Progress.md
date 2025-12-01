@@ -82,10 +82,10 @@ We'll start working on it right away, and should be done ideally by sunday eveni
 We further talked about our progress about the project: the issues, concerns etc. We also discussed our plan of action on how we are going to implemenet next set of features. We plan to meet again tomorrow i.e Nov 18 and work on the project togehter.
 
 
-###Team Meeting @18 Nov Notes (Joined by Pavan, Siya, Krishika, Vasu, Yashit, Aymone):
+### Team Meeting @18 Nov Notes (Joined by Pavan, Siya, Krishika, Vasu, Yashit, Aymone):
 We further discussed about our progress about the project: the issues, concerns etc. Pavan needed some help regarding the Explore Events page so he & Siya were working on it. The rest were continuing with their work. 
 
-###Team Meeting @20 Nov Notes (Joined by Siya, Krishika, Yashit, Vasu):
+### Team Meeting @20 Nov Notes (Joined by Siya, Krishika, Yashit, Vasu):
 
 
 
