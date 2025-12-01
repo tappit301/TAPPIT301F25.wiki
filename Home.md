@@ -47,7 +47,7 @@ This section documents the final stage of the project, finalizing our project fe
 - [UI Mockups]
 - [Storyboards]
 - [UML Diagrams]
-- [CRC Cards]
+- [CRC Cards](https://github.com/tappit301/TAPPIT301F25/wiki/CRC-CARDS:-PART-4)
 
 ---
 
