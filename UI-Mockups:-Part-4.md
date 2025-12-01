@@ -20,3 +20,6 @@ US 01.07.01 As an entrant, I want to be identified by my device, so that I don't
 
 US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
 
+<img width="1204" height="469" alt="image" src="https://github.com/user-attachments/assets/9bb66f04-f751-41c3-88ce-33a51ef1f35a" />
+
+
