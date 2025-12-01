@@ -46,7 +46,7 @@ This section documents the final stage of the project, finalizing our project fe
 - [Product Backlog](https://github.com/tappit301/TAPPIT301F25/wiki/Product-Backlog:-Part-4)
 - [UI Mockups](https://github.com/tappit301/TAPPIT301F25/wiki/UI-Mockups:-Part-4)
 - [Storyboards](https://github.com/tappit301/TAPPIT301F25/wiki/Storyboard:-Part-4)
-- [UML Diagrams]
+- [UML Diagrams](https://github.com/tappit301/TAPPIT301F25/wiki/UML-Diagrams:-part-4)
 - [CRC Cards](https://github.com/tappit301/TAPPIT301F25/wiki/CRC-CARDS:-PART-4)
 
 ---
