@@ -38,5 +38,19 @@ Note :-> here in the attached fragment, it probably not showing the delete profi
 
 <img width="913" height="275" alt="image" src="https://github.com/user-attachments/assets/653384d1-9c95-4bbd-9df8-1f2fc52520e2" />
 
+US 03.01.01 As an administrator, I want to be able to remove events.
 
+US 03.02.01 As an administrator, I want to be able to remove profiles.
+
+US 03.03.01 As an administrator, I want to be able to remove images.
+
+US 03.04.01 As an administrator, I want to be able to browse events.
+
+US 03.05.01 As an administrator, I want to be able to browse profiles.
+
+US 03.06.01 As an administrator, I want to be able to browse images that are uploaded so I can remove them if necessary.
+
+US 03.07.01 As an administrator I want to remove organizers that violate app policy.
+
+US 03.08.01 As an administrator, I want to review logs of all notifications sent to entrants by organizers.
 
