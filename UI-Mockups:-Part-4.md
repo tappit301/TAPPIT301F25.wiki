@@ -36,4 +36,7 @@ US 01.06.01 As an entrant I want to view event details within the app by scannin
 
 Note :-> here in the attached fragment, it probably not showing the delete profile but we do implement in our codebase.
 
+<img width="913" height="275" alt="image" src="https://github.com/user-attachments/assets/653384d1-9c95-4bbd-9df8-1f2fc52520e2" />
+
+
 
