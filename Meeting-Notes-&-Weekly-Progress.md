@@ -91,7 +91,8 @@ We further discussed about our progress about the project: the issues, concerns 
 
 
 ### Team Meeting @25 Nov Notes:
-We further discussed about our progress about the project: the issues, concerns etc. We also discussed our plan of action on how we are going to implement next set of features.
+We further discussed about our progress about the project: the issues, concerns etc. We also discussed our plan of action on how we are going to implement next set of features. Yashit was working to implement the geolocation feature. Aymone was working on the profile features. We decided to meet on 27th November to discuss further. 
 
 
 ### Team Meeting @27 Nov Notes:
+We further discussed about our progress about the project: the issues, concerns etc. We also discussed our plan of action on how we are going to implement next set of features. Pavan was working on the test cases. The others were continuing their work.
