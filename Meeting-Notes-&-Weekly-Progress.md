@@ -91,7 +91,7 @@ We further discussed about our progress about the project: the issues, concerns 
 
 
 ### Team Meeting @25 Nov Notes:
-
 We further discussed about our progress about the project: the issues, concerns etc. We also discussed our plan of action on how we are going to implement next set of features.
 
 
+### Team Meeting @27 Nov Notes:
