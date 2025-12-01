@@ -51,5 +51,9 @@ This section documents the final stage of the project, finalizing our project fe
 
 ---
 
-### Meeting Minutes
+### Meeting Minutes & Weekly Progress:
 Document contains logs/notes of our group meetings we did throughtout the semester for the project. The documents contains most of the meeting records while it is missing some of our impromptu in-person meetings we did
+
+[Meeting Minutes](https://github.com/tappit301/TAPPIT301F25/wiki/Meeting-Notes-&-Weekly-Progress)
+
+---
