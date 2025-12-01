@@ -19,7 +19,7 @@ The app supports three user roles:
 ---
 ## Documentation Overview
 
-### Project Part 2 — Requirements & Design]([Project Part 2](https://github.com/tappit301/TAPPIT301F25/wiki))
+### Project Part 2 — Requirements & Design(Project Part 2)
 This section focuses on the ** initial planning and design phase** of the application.  
 It includes:
 - The [product backlogs](https://github.com/tappit301/TAPPIT301F25/wiki/Product-Backlog) of user stories with story points and risk levels  
@@ -29,7 +29,7 @@ It includes:
 
 ---
 
-### Project Part 3 — Implementation & Integration](Project Part 3)
+### Project Part 3 — Implementation & Integration(Project Part 3)
 This section documents the **development and integration phase**, where the planned features were implemented using **Firebase** and **Android Studio**.  
 It highlights our team’s progress in transforming the initial designs into a functional Android application — as demonstrated through the: 
 - [Product Backlog](https://github.com/tappit301/TAPPIT301F25/wiki/Product-Backlog:-project-3)
@@ -45,7 +45,7 @@ This section documents the final stage of the project, finalizing our project fe
 
 - [Product Backlog]
 - [UI Mockups]
-- [Storyboards]
+- [Storyboards](https://github.com/tappit301/TAPPIT301F25/wiki/Storyboard:-Part-4)
 - [UML Diagrams]
 - [CRC Cards](https://github.com/tappit301/TAPPIT301F25/wiki/CRC-CARDS:-PART-4)
 
