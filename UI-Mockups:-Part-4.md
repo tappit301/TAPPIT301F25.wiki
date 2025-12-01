@@ -5,3 +5,13 @@ US 01.05.05 As an entrant, I want to be informed about the criteria or guideline
 <img width="601" height="389" alt="image" src="https://github.com/user-attachments/assets/c5a81ab3-1b74-4a5d-b5b6-625d6f8f4b4e" />
 
 US 01.01.04 As an entrant, I want to filter events based on my interests and availability.
+
+<img width="289" height="719" alt="image" src="https://github.com/user-attachments/assets/04ad0b90-70d3-44a9-9e40-f6133b68bdc0" />
+
+US 01.01.01 As an entrant, I want to join the waiting list for a specific event
+
+US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
+
+US 01.06.02 As an entrant I want to be able to be sign up for an event by from the event details.
+
+US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password.
